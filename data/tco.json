@@ -20556,6 +20556,178 @@
    "p10": 11.7,
    "p50": 11.74,
    "p90": 11.79
+  },
+  {
+   "corte": "2026-12-21",
+   "vigDesde": "2026-12-22",
+   "vigHasta": "2026-12-22",
+   "bancos": {
+    "BANCO BISA": {
+     "n": 280,
+     "monto": 6257479.07,
+     "tco": 11.73,
+     "min": 11.04,
+     "max": 11.9,
+     "montoMin": 43701.88,
+     "montoMax": 507.48,
+     "montoBs": 73363103,
+     "prom": 11.4905
+    },
+    "BANCO DE CREDITO": {
+     "n": 1117,
+     "monto": 10371457.01,
+     "tco": 11.63,
+     "min": 11,
+     "max": 12.04,
+     "montoMin": 0.01,
+     "montoMax": 3000,
+     "montoBs": 120733369,
+     "prom": 11.6728
+    },
+    "BANCO DE LA NACIÓN ARGENTINA": {
+     "n": 75,
+     "monto": 144809.4,
+     "tco": 11.7,
+     "min": 11.04,
+     "max": 11.74,
+     "montoMin": 15529.42,
+     "montoMax": 69279.98,
+     "montoBs": 1685292,
+     "prom": 11.0919
+    },
+    "BANCO ECONOMICO": {
+     "n": 30,
+     "monto": 228039.5,
+     "tco": 11.7,
+     "min": 10.74,
+     "max": 11.7,
+     "montoMin": 6426.97,
+     "montoMax": 124950,
+     "montoBs": 2647609,
+     "prom": 10.874
+    },
+    "BANCO FIE": {
+     "n": 23,
+     "monto": 1148056.25,
+     "tco": 11.77,
+     "min": 10.74,
+     "max": 11.765,
+     "montoMin": 6060.94,
+     "montoMax": 1003653.31,
+     "montoBs": 13495827,
+     "prom": 10.8276
+    },
+    "BANCO FORTALEZA": {
+     "n": 8,
+     "monto": 406266.36,
+     "tco": 11.76,
+     "min": 11.44,
+     "max": 11.77,
+     "montoMin": 288.74,
+     "montoMax": 199975,
+     "montoBs": 4779239,
+     "prom": 11.555
+    },
+    "BANCO GANADERO": {
+     "n": 234,
+     "monto": 12319592.75,
+     "tco": 11.7,
+     "min": 8.2,
+     "max": 12.09,
+     "montoMin": 3092.84,
+     "montoMax": 406.47,
+     "montoBs": 144194945,
+     "prom": 11.5841
+    },
+    "BANCO MERCANTIL SANTA CRUZ": {
+     "n": 143,
+     "monto": 7806105.37,
+     "tco": 11.75,
+     "min": 10.73,
+     "max": 11.796,
+     "montoMin": 94709.49,
+     "montoMax": 249930,
+     "montoBs": 91640271,
+     "prom": 10.8657
+    },
+    "BANCO NACIONAL DE BOLIVIA": {
+     "n": 274,
+     "monto": 2154461.86,
+     "tco": 11.5,
+     "min": 10.94,
+     "max": 11.75,
+     "montoMin": 364477.9,
+     "montoMax": 11.34,
+     "montoBs": 24652780,
+     "prom": 11.0874
+    },
+    "BANCO PRODEM": {
+     "n": 16,
+     "monto": 1671.65,
+     "tco": 11.44,
+     "min": 11.44,
+     "max": 11.44,
+     "montoMin": 1671.65,
+     "montoMax": 1671.65,
+     "montoBs": 19124,
+     "prom": 11.44
+    },
+    "BANCO PYME DE LA COMUNIDAD": {
+     "n": 1,
+     "monto": 980,
+     "tco": 11.34,
+     "min": 11.34,
+     "max": 11.34,
+     "montoMin": 980,
+     "montoMax": 980,
+     "montoBs": 11113,
+     "prom": 11.34
+    },
+    "BANCO PYME ECOFUTURO": {
+     "n": 2,
+     "monto": 6.54,
+     "tco": 10.74,
+     "min": 10.74,
+     "max": 10.74,
+     "montoMin": 6.54,
+     "montoMax": 6.54,
+     "montoBs": 70,
+     "prom": 10.74
+    },
+    "BANCO SOLIDARIO": {
+     "n": 60,
+     "monto": 2829818.4,
+     "tco": 11.74,
+     "min": 10.57,
+     "max": 11.81,
+     "montoMin": 12917.58,
+     "montoMax": 95,
+     "montoBs": 33229518,
+     "prom": 10.8692
+    },
+    "BANCO UNION": {
+     "n": 44,
+     "monto": 39194.67,
+     "tco": 10.74,
+     "min": 10.74,
+     "max": 10.74,
+     "montoMin": 39194.67,
+     "montoMax": 39194.67,
+     "montoBs": 420951,
+     "prom": 10.74
+    }
+   },
+   "n": 2307,
+   "monto": 43707938.83,
+   "tco": 11.71,
+   "min": 8.2,
+   "max": 12.09,
+   "montoMin": 3092.84,
+   "montoMax": 406.47,
+   "montoBs": 510873211,
+   "p10": 11.63,
+   "p50": 11.71,
+   "p90": 11.77
   }
  ]
 }
